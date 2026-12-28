@@ -55,3 +55,17 @@ Screens were taken from Foodics' own documentation only. No screen was redrawn o
 ## Caveat
 
 A few hotspot boxes sit slightly off their control — the Home menu list and the Reports submenu in particular. They still open the right screen.
+
+## Second opinion (Muse, 28 Dec 2026)
+
+Asked to review the screen list for gaps and duplicates. It answered with "existence in the app unknown" caveats, which is the right posture.
+
+Flagged as possibly missing (not captured, and not verified to exist):
+split bill across methods or guests · refund of a payment (a return is not the same thing) · manager approval or override PIN for voids and discounts · table transfer, merge and seat assignment · reprint receipt and receipt options (email/SMS) · customer selection, loyalty and house-account charging · printer or KDS failure and offline-order recovery · paid-in/paid-out beyond drawer operations.
+
+Flagged as near-duplicates (kept on purpose as before/after states):
+modifiers before and after choosing · discount dialog and applied · product availability and its toggle · order type and delivery · close-till steps · courses and hold-course · Orders Summary date picker and report.
+
+## Resolution note
+
+Every screen here is 800 to 1680 pixels wide. Seven screens come from Foodics' own F5 cashier tutorial videos, which are published at 480p only - checked against the player's own list of available qualities on four separate videos from that series. The other 37 come from the help centre's own images, which are sharper.
